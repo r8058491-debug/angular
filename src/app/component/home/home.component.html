@@ -1,0 +1,26 @@
+<h2> Hello Guys</h2>
+<h2>Hello {{name}}</h2>]
+<input [(ngModel)]="age">;
+<input type="number" [(ngModel)]="marks">;
+
+<h2>Hello {{name}}, My Age is {{age}}</h2>
+<p>{{marks>=40 ? 'Pass' : 'Fail'}} </p>
+
+ <!-- yeh interpolation hai  -->
+<img src="{{imageUrl}}" class="hello">
+
+
+ <!-- yeh property binding hai  -->
+<img [src]="imageUrl" >
+
+<!-- yeh property binding hai -->
+<button [disabled]="isDisabled">Click me</button>
+
+<!-- yeh try kiya tha interpolation ke saath jo sahi approach nahi hai  -->
+<button disabled="{{isDisabled}}">Click me</button>
+
+
+<!-- yeh hai event binding  -->
+<button (click)="handle()">Aa gya Message</button>
+
+
