@@ -23,4 +23,15 @@
 <!-- yeh hai event binding  -->
 <button (click)="handle()">Aa gya Message</button>
 
+<input (input)="getValue($event)">
+<p>{{value}}</p>
 
+<input #inputValue>
+<button (click)="showText(inputValue.value)">Show</button>
+
+<p>{{text}}</p>
+
+<input #hello>
+<button (click)="showHello(hello.value)">Say</button>
+
+<p>{{greeting}}</p>

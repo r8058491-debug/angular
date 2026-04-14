@@ -19,5 +19,23 @@ export class HomeComponent {
   handle() {
     console.log("Print done");
   }
+
+  value:string='';
+
+  getValue(event:any){
+    this.value=event.target.value;
+  }
+
+  text:string='';
+
+  showText(value:string){
+    this.text=value;
+  }
+
+  greeting:string='';
+
+  showHello(value:string){
+    this.greeting=value;
+  }
 }
 
